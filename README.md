@@ -1,7 +1,7 @@
 # Diffusion-Based Generative Model for Synthetic Face Images
 
 ## Project Overview
-This project focuses on developing a diffusion-based generative model to create synthetic face images. The dataset consists of facial images categorized into three demographic groups: Orientals, Indians, and White Europeans. The model generates images that blend features from these groups using a UNet-based architecture.
+This project focuses on developing a diffusion-based generative model to create synthetic face images. The dataset consists of facial images categorized into three demographic groups: East Asian, South Asian, and European. The model generates images that blend features from these groups using a UNet-based architecture.
 
 The main objective is to demonstrate the capability of diffusion-based models to generate diverse and realistic synthetic faces while maintaining demographic diversity.
 
